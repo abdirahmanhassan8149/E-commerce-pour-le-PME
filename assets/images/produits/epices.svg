@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Épices et produits du terroir">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d97706"/><stop offset="1" stop-color="#5c2a06"/></linearGradient><linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d7a7"/><stop offset="1" stop-color="#b97832"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="140" cy="120" r="160" fill="#fff" opacity=".07"/>
+  <path d="M220 300h360c0 120-70 190-180 190S220 420 220 300Z" fill="url(#bowl)" stroke="#8a4c18" stroke-width="6"/>
+  <path d="M220 300c40-40 90-60 180-60s140 20 180 60" fill="#e8b777" opacity=".85"/>
+  <circle cx="310" cy="290" r="26" fill="#b91c1c"/><circle cx="380" cy="275" r="30" fill="#f59e0b"/><circle cx="455" cy="292" r="24" fill="#7c2d12"/><circle cx="520" cy="282" r="28" fill="#eab308"/>
+  <path d="M400 200c-20-30 10-60 40-70-10 40 0 60-10 80" fill="none" stroke="#86efac" stroke-width="8" stroke-linecap="round"/>
+  <text x="400" y="555" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#f7dfb9" letter-spacing="4">SAVEURS DU TERROIR</text>
+</svg>

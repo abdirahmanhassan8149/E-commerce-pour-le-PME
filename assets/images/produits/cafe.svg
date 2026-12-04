@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Café de spécialité">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5e3c"/><stop offset="1" stop-color="#2b1a10"/></linearGradient><linearGradient id="cup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe6f2"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="450" r="200" fill="#fff" opacity=".06"/>
+  <ellipse cx="400" cy="470" rx="210" ry="34" fill="#160c06" opacity=".5"/>
+  <path d="M250 250h260v120c0 70-58 110-130 110s-130-40-130-110V250Z" fill="url(#cup)" stroke="#a5b8d0" stroke-width="4"/>
+  <ellipse cx="380" cy="250" rx="130" ry="34" fill="#f0f4fa"/>
+  <ellipse cx="380" cy="250" rx="105" ry="25" fill="#5b351d"/>
+  <path d="M510 280h34c42 0 62 32 62 62s-22 60-62 60h-34" fill="none" stroke="#d7e2f1" stroke-width="18"/>
+  <path d="M330 200c-14-30 14-40 4-70M380 198c-14-30 14-40 4-70M428 202c-14-30 14-40 4-70" fill="none" stroke="#e9d6c4" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#f2dfcf" letter-spacing="4">CAFÉ DE SPÉCIALITÉ</text>
+</svg>

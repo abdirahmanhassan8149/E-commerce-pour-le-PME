@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Théière et thé vert">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#064e3b"/></linearGradient><linearGradient id="pot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c8e6da"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="660" cy="120" r="170" fill="#fff" opacity=".07"/>
+  <ellipse cx="400" cy="500" rx="210" ry="30" fill="#03291f" opacity=".4"/>
+  <ellipse cx="400" cy="430" rx="170" ry="46" fill="#e8f7f1"/>
+  <path d="M280 260h240v110c0 60-50 90-120 90s-120-30-120-90V260Z" fill="url(#pot)" stroke="#8fb3a6" stroke-width="5"/>
+  <path d="M520 290h30c46 0 66 34 66 62s-20 58-66 58h-30" fill="none" stroke="#c8e6da" stroke-width="18"/>
+  <path d="M280 300l-66-40 36-40 56 44" fill="none" stroke="#c8e6da" stroke-width="16" stroke-linejoin="round"/>
+  <ellipse cx="400" cy="260" rx="120" ry="30" fill="#e8f7f1"/>
+  <circle cx="400" cy="252" r="9" fill="#10b981"/>
+  <path d="M340 210c-12-25 12-34 2-58M400 206c-12-25 12-34 2-58M456 210c-12-25 12-34 2-58" fill="none" stroke="#d1fae5" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#d1fae5" letter-spacing="4">THÉ &amp; BIEN-ÊTRE</text>
+</svg>

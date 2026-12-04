@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Mode et accessoires">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef476f"/><stop offset="1" stop-color="#4a0d22"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="140" cy="100" r="150" fill="#fff" opacity=".07"/>
+  <path d="M400 120l70 60-30 30 60 80-40 80h-120l-40-80 60-80-30-30 70-60Z" fill="none" stroke="#ffd7e1" stroke-width="12" stroke-linejoin="round"/>
+  <text x="400" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#fff" letter-spacing="6">MODE</text>
+</svg>

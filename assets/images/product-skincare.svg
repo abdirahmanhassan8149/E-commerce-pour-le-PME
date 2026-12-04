@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Coffret de soins">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="670" cy="100" r="200" fill="#ffe4e6" opacity=".2"/>
+  <rect x="250" y="240" width="300" height="220" rx="22" fill="#f8fafc"/>
+  <rect x="250" y="240" width="300" height="40" rx="20" fill="#fecdd3"/>
+  <rect x="292" y="315" width="70" height="110" rx="16" fill="#fda4af"/>
+  <rect x="380" y="290" width="70" height="135" rx="16" fill="#fb7185"/>
+  <circle cx="475" cy="360" r="36" fill="#fecdd3"/>
+  <path d="M475 330v60M445 360h60" stroke="#9d174d" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+</svg>

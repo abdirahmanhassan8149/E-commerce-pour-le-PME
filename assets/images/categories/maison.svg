@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Maison et décoration">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#7c2d12"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="650" cy="380" r="170" fill="#fff" opacity=".07"/>
+  <path d="M290 240l110-100 110 100v130H290V240Z" fill="none" stroke="#fff1d6" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="370" y="300" width="60" height="70" fill="none" stroke="#fff1d6" stroke-width="10"/>
+  <text x="400" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#fff" letter-spacing="6">MAISON</text>
+</svg>

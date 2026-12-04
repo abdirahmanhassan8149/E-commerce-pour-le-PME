@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Beauté et soins">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9d174d"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="700" cy="90" r="180" fill="#ffffff" opacity=".10"/>
+  <circle cx="100" cy="540" r="220" fill="#000000" opacity=".10"/>
+  <rect x="300" y="230" width="200" height="190" rx="28" fill="#ffffff" opacity=".95"/>
+  <rect x="330" y="180" width="140" height="60" rx="14" fill="#fbcfe8"/>
+  <circle cx="400" cy="330" r="44" fill="#fb7185" opacity=".55"/>
+  <path d="M400 310c14 10 14 32 0 44-14-12-14-34 0-44z" fill="#9d174d"/>
+  <text x="400" y="530" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="42" font-weight="700">Beauté &amp; Soins</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Soin cosmétique naturel">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d63384"/><stop offset="1" stop-color="#3b0d2a"/></linearGradient><linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3f1"/><stop offset="1" stop-color="#f5a6cb"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="120" r="180" fill="#fff" opacity=".08"/>
+  <ellipse cx="400" cy="495" rx="170" ry="26" fill="#2a081d" opacity=".5"/>
+  <rect x="320" y="130" width="160" height="60" rx="16" fill="#e8c26a"/>
+  <rect x="345" y="180" width="110" height="36" fill="#c99f3d"/>
+  <path d="M300 216h200c20 0 34 14 34 34v190c0 44-30 60-70 60H336c-40 0-70-16-70-60V250c0-20 14-34 34-34Z" fill="url(#bottle)"/>
+  <rect x="300" y="300" width="200" height="100" fill="#fff" opacity=".6"/>
+  <text x="400" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#a11f5d">NATUREL</text>
+  <text x="400" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#a11f5d" letter-spacing="2">SOIN ÉCLAT</text>
+  <path d="M560 420c40-20 70-10 90 20" fill="none" stroke="#ffd1e6" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+</svg>

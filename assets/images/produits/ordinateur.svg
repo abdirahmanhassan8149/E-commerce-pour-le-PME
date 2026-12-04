@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ordinateur portable">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#0b1f3a"/></linearGradient><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e4fd8"/><stop offset="1" stop-color="#0d2a4f"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="140" cy="140" r="160" fill="#fff" opacity=".05"/>
+  <path d="M230 180h340a20 20 0 0 1 20 20v200H210V200a20 20 0 0 1 20-20Z" fill="#0f1b2d" stroke="#8494ab" stroke-width="6"/>
+  <rect x="238" y="208" width="324" height="164" rx="6" fill="url(#scr)"/>
+  <path d="M180 400h440l30 46a16 16 0 0 1-14 24H164a16 16 0 0 1-14-24l30-46Z" fill="#c8d5e6"/>
+  <rect x="330" y="420" width="140" height="12" rx="6" fill="#8494ab"/>
+  <path d="M270 260h90M270 290h150M270 320h110" stroke="#7fb0ff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <text x="400" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#c3d3ea" letter-spacing="4">TECH PRO</text>
+</svg>

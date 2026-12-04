@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Montre connectée">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="660" cy="100" r="200" fill="#5eead4" opacity=".2"/>
+  <rect x="355" y="120" width="90" height="110" rx="22" fill="#f8fafc"/>
+  <rect x="355" y="370" width="90" height="110" rx="22" fill="#f8fafc"/>
+  <rect x="300" y="205" width="200" height="190" rx="46" fill="#f8fafc"/>
+  <rect x="325" y="230" width="150" height="140" rx="32" fill="#0f172a"/>
+  <path d="M400 262v38l26 20" fill="none" stroke="#2dd4bf" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="300" r="52" fill="none" stroke="#2dd4bf" stroke-width="4" opacity=".4"/>
+</svg>
